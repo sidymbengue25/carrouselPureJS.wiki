@@ -1,1 +1,1 @@
-Welcome to the carrouselPureJS wiki!
+Welcome to the carrouselPureJS made by sidymbengue25!
